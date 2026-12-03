@@ -7,6 +7,3 @@
 [submodule "neblab-shared"]
 	path = neblab-shared
 	url = https://github.com/Nebuska/neblab-shared.git
-[submodule "neblab-account"]
-	path = neblab-account
-	url = https://github.com/Nebuska/neblab-shared.git
