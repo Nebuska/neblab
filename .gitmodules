@@ -9,4 +9,4 @@
 	url = https://github.com/Nebuska/neblab-shared.git
 [submodule "neblab-account"]
 	path = neblab-account
-	url = https://github.com/Nebuska/neblab-account.git
+	url = https://github.com/Nebuska/neblab-shared.git
