@@ -1,0 +1,12 @@
+[submodule "nebflix"]
+	path = nebflix
+	url = https://github.com/Nebuska/nebflix.git
+[submodule "frontend-nebflix"]
+	path = frontend-nebflix
+	url = https://github.com/Nebuska/frontend-nebflix.git
+[submodule "neblab-shared"]
+	path = neblab-shared
+	url = https://github.com/Nebuska/neblab-shared.git
+[submodule "neblab-account"]
+	path = neblab-account
+	url = https://github.com/Nebuska/neblab-shared.git
